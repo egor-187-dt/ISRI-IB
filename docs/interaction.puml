@@ -1,0 +1,26 @@
+@startuml
+title Регистрация и обработка инцидента ИБ
+actor Оператор
+participant "Django: middleware / views / forms" as Web
+database "PostgreSQL" as DB
+Оператор -> Web: POST регистрации (сессия, CSRF, атрибуты)
+Web -> DB: Проверка пользователя, роли, режима и графика
+Web -> Web: Валидация формы и разрешённых атрибутов
+group transaction.atomic
+Web -> DB: INSERT incidents (status = registered)
+Web -> DB: INSERT incident_history (status = registered)
+end
+Web --> Оператор: Карточка инцидента
+Оператор -> Web: POST обработки
+Web -> DB: SELECT доступного инцидента FOR UPDATE
+Web -> Web: Проверка доступа и допустимого перехода
+group transaction.atomic
+Web -> DB: UPDATE incidents (новый статус / атрибуты)
+Web -> DB: INSERT history (статус события, было / стало)
+end
+Web --> Оператор: Обновлённая карточка и полная история
+note over Web, DB
+При ошибке: ROLLBACK всей операции.
+Конфиденциальность и назначение другого оператора — администратор безопасности.
+end note
+@enduml

@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="2280" viewBox="0 0 1560 2280">
+<rect width="100%" height="100%" fill="#f4f6f8"/>
+<text x="50" y="48" font-family="Arial" font-size="27" font-weight="bold" fill="#223548">Предметная физическая ER-диаграмма</text>
+<text x="50" y="80" font-family="Arial" font-size="16" fill="#526574">helpdesk_app · public · 9 таблиц · 9 внешних ключей · PostgreSQL, 27.11.2026</text>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#526574" stroke-width="1.2"/></marker></defs>
+<rect x="40" y="110" width="1460" height="2040" rx="12" fill="#eef2f5" stroke="#cad3db"/>
+<text x="60" y="140" font-family="Arial" font-size="16" font-weight="bold" fill="#526574">ПРЕДМЕТНЫЕ ТАБЛИЦЫ</text>
+<polyline points="460,280 560,280" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R01" points="460,280 560,280" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="467" y="254" width="44" height="20" fill="#f4f6f8"/>
+<text x="470" y="270" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..1</text>
+<rect x="509" y="254" width="44" height="20" fill="#f4f6f8"/>
+<text x="512" y="270" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<polyline points="940,280 1040,280 1040,600 1080,600" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R02" points="940,280 1040,280 1040,600 1080,600" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="947" y="254" width="44" height="20" fill="#f4f6f8"/>
+<text x="950" y="270" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">1</text>
+<rect x="1029" y="574" width="44" height="20" fill="#f4f6f8"/>
+<text x="1032" y="590" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<polyline points="940,320 980,320 980,640 1080,640" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R03" points="940,320 980,320 980,640 1080,640" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="947" y="294" width="44" height="20" fill="#f4f6f8"/>
+<text x="950" y="310" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..1</text>
+<rect x="1029" y="614" width="44" height="20" fill="#f4f6f8"/>
+<text x="1032" y="630" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<polyline points="940,1140 980,1140 980,720 1080,720" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R04" points="940,1140 980,1140 980,720 1080,720" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="947" y="1114" width="44" height="20" fill="#f4f6f8"/>
+<text x="950" y="1130" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">1</text>
+<rect x="1029" y="694" width="44" height="20" fill="#f4f6f8"/>
+<text x="1032" y="710" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<polyline points="1160,1400 1160,980" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R05" points="1160,1400 1160,980" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1165" y="1372" width="44" height="20" fill="#f4f6f8"/>
+<text x="1168" y="1388" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">1</text>
+<rect x="1165" y="988" width="44" height="20" fill="#f4f6f8"/>
+<text x="1168" y="1004" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<polyline points="940,840 1020,840 1020,680 1080,680" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R06" points="940,840 1020,840 1020,680 1080,680" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="947" y="814" width="44" height="20" fill="#f4f6f8"/>
+<text x="950" y="830" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">1</text>
+<rect x="1029" y="654" width="44" height="20" fill="#f4f6f8"/>
+<text x="1032" y="670" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<polyline points="1080,760 1040,760 1040,1480 940,1480" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R07" points="1080,760 1040,760 1040,1480 940,1480" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1029" y="734" width="44" height="20" fill="#f4f6f8"/>
+<text x="1032" y="750" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">1</text>
+<rect x="947" y="1454" width="44" height="20" fill="#f4f6f8"/>
+<text x="950" y="1470" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<polyline points="640,560 640,600 520,600 520,1360 640,1360 640,1400" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R08" points="640,560 640,600 520,600 520,1360 640,1360 640,1400" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="645" y="568" width="44" height="20" fill="#f4f6f8"/>
+<text x="648" y="584" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">1</text>
+<rect x="645" y="1372" width="44" height="20" fill="#f4f6f8"/>
+<text x="648" y="1388" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<polyline points="1080,1480 1040,1480 1040,1520 940,1520" fill="none" stroke="#f4f6f8" stroke-width="7" stroke-linejoin="round"/>
+<polyline data-relation="R09" points="1080,1480 1040,1480 1040,1520 940,1520" fill="none" stroke="#526574" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="1029" y="1454" width="44" height="20" fill="#f4f6f8"/>
+<text x="1032" y="1470" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..1</text>
+<rect x="947" y="1494" width="44" height="20" fill="#f4f6f8"/>
+<text x="950" y="1510" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">0..N</text>
+<rect x="494.0" y="291.0" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="510.0" y="306.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R01</text>
+<rect x="1024.0" y="431.0" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="1040.0" y="446.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R02</text>
+<rect x="964.0" y="471.0" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="980.0" y="486.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R03</text>
+<rect x="964.0" y="921.0" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="980.0" y="936.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R04</text>
+<rect x="1144.0" y="1181.0" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="1160.0" y="1196.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R05</text>
+<rect x="1004.0" y="778.2" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="1020.0" y="793.2" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R06</text>
+<rect x="1024.0" y="1111.0" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="1040.0" y="1126.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R07</text>
+<rect x="504.0" y="971.0" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="520.0" y="986.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R08</text>
+<rect x="974.0" y="1531.0" width="32" height="18" rx="3" fill="#f4f6f8"/>
+<text x="990.0" y="1546.0" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#334f64">R09</text>
+<rect data-table="roles" x="80" y="200" width="380" height="200" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M85,200 H455 Q460,200 460,205 V240 H80 V205 Q80,200 85,200" fill="#344f65"/>
+<text x="94" y="227" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">roles</text>
+<text x="92" y="264" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="152" y="264" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="448" y="264" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="92" y="288" font-family="Consolas,monospace" font-size="13" fill="#263746">UQ</text>
+<text x="152" y="288" font-family="Consolas,monospace" font-size="14" fill="#263746">code</text>
+<text x="448" y="288" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(32)</text>
+<text x="92" y="312" font-family="Consolas,monospace" font-size="13" fill="#263746">UQ</text>
+<text x="152" y="312" font-family="Consolas,monospace" font-size="14" fill="#263746">name</text>
+<text x="448" y="312" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(100)</text>
+<text x="92" y="336" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="152" y="336" font-family="Consolas,monospace" font-size="14" fill="#263746">description</text>
+<text x="448" y="336" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<rect data-table="users" x="560" y="200" width="380" height="360" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M565,200 H935 Q940,200 940,205 V240 H560 V205 Q560,200 565,200" fill="#344f65"/>
+<text x="574" y="227" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">users</text>
+<text x="572" y="264" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="632" y="264" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="928" y="264" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="572" y="288" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="288" font-family="Consolas,monospace" font-size="14" fill="#263746">password</text>
+<text x="928" y="288" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(128)</text>
+<text x="572" y="312" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="312" font-family="Consolas,monospace" font-size="14" fill="#263746">last_login</text>
+<text x="928" y="312" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">timestamptz ?</text>
+<text x="572" y="336" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="336" font-family="Consolas,monospace" font-size="14" fill="#263746">is_superuser</text>
+<text x="928" y="336" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">boolean</text>
+<text x="572" y="360" font-family="Consolas,monospace" font-size="13" fill="#263746">UQ</text>
+<text x="632" y="360" font-family="Consolas,monospace" font-size="14" fill="#263746">username</text>
+<text x="928" y="360" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(150)</text>
+<text x="572" y="384" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="384" font-family="Consolas,monospace" font-size="14" fill="#263746">first_name</text>
+<text x="928" y="384" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(150)</text>
+<text x="572" y="408" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="408" font-family="Consolas,monospace" font-size="14" fill="#263746">last_name</text>
+<text x="928" y="408" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(150)</text>
+<text x="572" y="432" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="432" font-family="Consolas,monospace" font-size="14" fill="#263746">email</text>
+<text x="928" y="432" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(254)</text>
+<text x="572" y="456" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="456" font-family="Consolas,monospace" font-size="14" fill="#263746">is_staff</text>
+<text x="928" y="456" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">boolean</text>
+<text x="572" y="480" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="480" font-family="Consolas,monospace" font-size="14" fill="#263746">is_active</text>
+<text x="928" y="480" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">boolean</text>
+<text x="572" y="504" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="504" font-family="Consolas,monospace" font-size="14" fill="#263746">date_joined</text>
+<text x="928" y="504" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">timestamptz</text>
+<text x="572" y="528" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="632" y="528" font-family="Consolas,monospace" font-size="14" fill="#345875">role_id</text>
+<text x="928" y="528" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint ?</text>
+<rect data-table="categories" x="560" y="1060" width="380" height="200" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M565,1060 H935 Q940,1060 940,1065 V1100 H560 V1065 Q560,1060 565,1060" fill="#344f65"/>
+<text x="574" y="1087" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">categories</text>
+<text x="572" y="1124" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="632" y="1124" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="928" y="1124" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="572" y="1148" font-family="Consolas,monospace" font-size="13" fill="#263746">UQ</text>
+<text x="632" y="1148" font-family="Consolas,monospace" font-size="14" fill="#263746">name</text>
+<text x="928" y="1148" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(100)</text>
+<text x="572" y="1172" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="1172" font-family="Consolas,monospace" font-size="14" fill="#263746">description</text>
+<text x="928" y="1172" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<rect data-table="statuses" x="1080" y="1400" width="380" height="200" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M1085,1400 H1455 Q1460,1400 1460,1405 V1440 H1080 V1405 Q1080,1400 1085,1400" fill="#344f65"/>
+<text x="1094" y="1427" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">statuses</text>
+<text x="1092" y="1464" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="1152" y="1464" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="1448" y="1464" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="1092" y="1488" font-family="Consolas,monospace" font-size="13" fill="#263746">UQ</text>
+<text x="1152" y="1488" font-family="Consolas,monospace" font-size="14" fill="#263746">code</text>
+<text x="1448" y="1488" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(32)</text>
+<text x="1092" y="1512" font-family="Consolas,monospace" font-size="13" fill="#263746">UQ</text>
+<text x="1152" y="1512" font-family="Consolas,monospace" font-size="14" fill="#263746">name</text>
+<text x="1448" y="1512" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(80)</text>
+<text x="1092" y="1536" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="1536" font-family="Consolas,monospace" font-size="14" fill="#263746">is_final</text>
+<text x="1448" y="1536" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">boolean</text>
+<rect data-table="assets" x="560" y="760" width="380" height="200" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M565,760 H935 Q940,760 940,765 V800 H560 V765 Q560,760 565,760" fill="#344f65"/>
+<text x="574" y="787" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">assets</text>
+<text x="572" y="824" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="632" y="824" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="928" y="824" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="572" y="848" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="848" font-family="Consolas,monospace" font-size="14" fill="#263746">name</text>
+<text x="928" y="848" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(120)</text>
+<text x="572" y="872" font-family="Consolas,monospace" font-size="13" fill="#263746">UQ</text>
+<text x="632" y="872" font-family="Consolas,monospace" font-size="14" fill="#263746">inventory_code</text>
+<text x="928" y="872" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(50)</text>
+<text x="572" y="896" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="896" font-family="Consolas,monospace" font-size="14" fill="#263746">description</text>
+<text x="928" y="896" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<text x="572" y="920" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="920" font-family="Consolas,monospace" font-size="14" fill="#263746">is_active</text>
+<text x="928" y="920" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">boolean</text>
+<rect data-table="incidents" x="1080" y="520" width="380" height="460" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M1085,520 H1455 Q1460,520 1460,525 V560 H1080 V525 Q1080,520 1085,520" fill="#344f65"/>
+<text x="1094" y="547" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">incidents</text>
+<text x="1092" y="584" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="1152" y="584" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="1448" y="584" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="1092" y="608" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="608" font-family="Consolas,monospace" font-size="14" fill="#263746">title</text>
+<text x="1448" y="608" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(200)</text>
+<text x="1092" y="632" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="632" font-family="Consolas,monospace" font-size="14" fill="#263746">description</text>
+<text x="1448" y="632" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<text x="1092" y="656" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="656" font-family="Consolas,monospace" font-size="14" fill="#263746">detected_at</text>
+<text x="1448" y="656" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">timestamptz</text>
+<text x="1092" y="680" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="680" font-family="Consolas,monospace" font-size="14" fill="#263746">severity</text>
+<text x="1448" y="680" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(16)</text>
+<text x="1092" y="704" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="704" font-family="Consolas,monospace" font-size="14" fill="#263746">confidentiality</text>
+<text x="1448" y="704" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(16)</text>
+<text x="1092" y="728" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="728" font-family="Consolas,monospace" font-size="14" fill="#263746">impact</text>
+<text x="1448" y="728" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<text x="1092" y="752" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="752" font-family="Consolas,monospace" font-size="14" fill="#263746">response_actions</text>
+<text x="1448" y="752" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<text x="1092" y="776" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="776" font-family="Consolas,monospace" font-size="14" fill="#263746">resolution</text>
+<text x="1448" y="776" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<text x="1092" y="800" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="800" font-family="Consolas,monospace" font-size="14" fill="#263746">created_at</text>
+<text x="1448" y="800" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">timestamptz</text>
+<text x="1092" y="824" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="1152" y="824" font-family="Consolas,monospace" font-size="14" fill="#263746">updated_at</text>
+<text x="1448" y="824" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">timestamptz</text>
+<text x="1092" y="848" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="1152" y="848" font-family="Consolas,monospace" font-size="14" fill="#345875">asset_id</text>
+<text x="1448" y="848" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="1092" y="872" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="1152" y="872" font-family="Consolas,monospace" font-size="14" fill="#345875">assignee_id</text>
+<text x="1448" y="872" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint ?</text>
+<text x="1092" y="896" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="1152" y="896" font-family="Consolas,monospace" font-size="14" fill="#345875">author_id</text>
+<text x="1448" y="896" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="1092" y="920" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="1152" y="920" font-family="Consolas,monospace" font-size="14" fill="#345875">category_id</text>
+<text x="1448" y="920" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="1092" y="944" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="1152" y="944" font-family="Consolas,monospace" font-size="14" fill="#345875">status_id</text>
+<text x="1448" y="944" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<rect data-table="incident_history" x="560" y="1400" width="380" height="280" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M565,1400 H935 Q940,1400 940,1405 V1440 H560 V1405 Q560,1400 565,1400" fill="#344f65"/>
+<text x="574" y="1427" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">incident_history</text>
+<text x="572" y="1464" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="632" y="1464" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="928" y="1464" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="572" y="1488" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="1488" font-family="Consolas,monospace" font-size="14" fill="#263746">action_type</text>
+<text x="928" y="1488" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(24)</text>
+<text x="572" y="1512" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="1512" font-family="Consolas,monospace" font-size="14" fill="#263746">old_value</text>
+<text x="928" y="1512" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<text x="572" y="1536" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="1536" font-family="Consolas,monospace" font-size="14" fill="#263746">new_value</text>
+<text x="928" y="1536" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">text</text>
+<text x="572" y="1560" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="1560" font-family="Consolas,monospace" font-size="14" fill="#263746">created_at</text>
+<text x="928" y="1560" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">timestamptz</text>
+<text x="572" y="1584" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="632" y="1584" font-family="Consolas,monospace" font-size="14" fill="#345875">actor_id</text>
+<text x="928" y="1584" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="572" y="1608" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="632" y="1608" font-family="Consolas,monospace" font-size="14" fill="#345875">incident_id</text>
+<text x="928" y="1608" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="572" y="1632" font-family="Consolas,monospace" font-size="13" fill="#345875">FK</text>
+<text x="632" y="1632" font-family="Consolas,monospace" font-size="14" fill="#345875">status_id</text>
+<text x="928" y="1632" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint ?</text>
+<rect data-table="work_schedule" x="80" y="1860" width="380" height="200" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M85,1860 H455 Q460,1860 460,1865 V1900 H80 V1865 Q80,1860 85,1860" fill="#344f65"/>
+<text x="94" y="1887" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">work_schedule</text>
+<text x="92" y="1924" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="152" y="1924" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="448" y="1924" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="92" y="1948" font-family="Consolas,monospace" font-size="13" fill="#263746">UQ</text>
+<text x="152" y="1948" font-family="Consolas,monospace" font-size="14" fill="#263746">weekday</text>
+<text x="448" y="1948" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">smallint</text>
+<text x="92" y="1972" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="152" y="1972" font-family="Consolas,monospace" font-size="14" fill="#263746">enabled</text>
+<text x="448" y="1972" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">boolean</text>
+<text x="92" y="1996" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="152" y="1996" font-family="Consolas,monospace" font-size="14" fill="#263746">opens_at</text>
+<text x="448" y="1996" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">time</text>
+<text x="92" y="2020" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="152" y="2020" font-family="Consolas,monospace" font-size="14" fill="#263746">closes_at</text>
+<text x="448" y="2020" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">time</text>
+<rect data-table="system_policy" x="560" y="1860" width="380" height="200" rx="5" fill="#ffffff" stroke="#95a5b3"/>
+<path d="M565,1860 H935 Q940,1860 940,1865 V1900 H560 V1865 Q560,1860 565,1860" fill="#344f65"/>
+<text x="574" y="1887" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">system_policy</text>
+<text x="572" y="1924" font-family="Consolas,monospace" font-size="13" fill="#263746">PK</text>
+<text x="632" y="1924" font-family="Consolas,monospace" font-size="14" fill="#263746">id</text>
+<text x="928" y="1924" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">bigint</text>
+<text x="572" y="1948" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="1948" font-family="Consolas,monospace" font-size="14" fill="#263746">mode</text>
+<text x="928" y="1948" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(16)</text>
+<text x="572" y="1972" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="1972" font-family="Consolas,monospace" font-size="14" fill="#263746">enforce_schedule</text>
+<text x="928" y="1972" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">boolean</text>
+<text x="572" y="1996" font-family="Consolas,monospace" font-size="13" fill="#263746"></text>
+<text x="632" y="1996" font-family="Consolas,monospace" font-size="14" fill="#263746">reason</text>
+<text x="928" y="1996" text-anchor="end" font-family="Consolas,monospace" font-size="12" fill="#667786">varchar(200)</text>
+<text x="50" y="2200" font-family="Arial" font-size="16" fill="#334f64">Стрелка: родительский PK → дочерний FK. У родителя 1 / 0..1; у ребёнка 0..N. ? = NULL допустим; UQ = UNIQUE.</text>
+<text x="50" y="2232" font-family="Arial" font-size="15" fill="#526574">R01–R09: см. таблицу отношений в ERD_AND_RELATIONSHIPS.md. work_schedule и system_policy не имеют FK.</text>
+<text x="50" y="2263" font-family="Arial" font-size="14" fill="#526574">Разрыв / мостик на пересечении линий: связи между линиями нет. Наложенных общих отрезков нет.</text>
+</svg>

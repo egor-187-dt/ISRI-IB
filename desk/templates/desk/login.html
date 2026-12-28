@@ -1,0 +1,5 @@
+{% extends 'desk/base.html' %}{% block title %}Вход — Инциденты ИБ{% endblock %}{% block content %}
+<div class="login-card"><div class="login-symbol">◈</div><h1>Вход в систему</h1><p class="muted">Регистрация и обработка инцидентов информационной безопасности</p>
+<form method="post">{% csrf_token %}{% if form.non_field_errors %}<div class="error">Неверный логин или пароль. Проверьте данные.</div>{% endif %}
+{% for field in form %}<label for="{{ field.id_for_label }}">{{ field.label }}</label>{{ field }}{{ field.errors }}{% endfor %}
+<button class="btn btn-primary wide">Войти</button></form><div class="hint">Доступ предоставляется администратором безопасности</div></div>{% endblock %}

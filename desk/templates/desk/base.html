@@ -1,0 +1,11 @@
+{% load static %}<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}Реестр инцидентов ИБ{% endblock %}</title><link rel="stylesheet" href="{% static 'desk/style.css' %}"></head>
+<body>{% if user.is_authenticated %}<aside class="sidebar">
+<div class="brand"><span class="brand-icon">◈</span><span>Инциденты ИБ<small>Регистрация и реагирование</small></span></div>
+<nav><a href="{% url 'dashboard' %}">▦ <span>Главная</span></a>
+{% if can_incidents %}<a href="{% url 'incidents' %}">☷ <span>Реестр инцидентов</span></a><a href="{% url 'incident_create' %}">＋ <span>Регистрация инцидента</span></a>{% endif %}
+{% if app_role == 'security_admin' %}<a href="{% url 'accounts' %}">⚙ <span>Пользователи и роли</span></a>{% endif %}
+{% if app_role == 'admin' %}<a href="{% url 'admin:desk_asset_changelist' %}">▤ <span>Информационные активы</span></a><a href="{% url 'admin:desk_category_changelist' %}">☷ <span>Категории инцидентов</span></a><a href="{% url 'admin:desk_systempolicy_changelist' %}">◷ <span>Режим работы</span></a><a href="{% url 'admin:desk_workschedule_changelist' %}">▦ <span>График работы</span></a>{% endif %}
+</nav><div class="sidebar-bottom"><div class="avatar">{{ user.username|slice:':1'|upper }}</div><div class="who"><strong>{{ user.get_full_name|default:user.username }}</strong><small>{{ user.role.name|default:'Администратор' }}</small></div><form method="post" action="{% url 'logout' %}">{% csrf_token %}<button title="Выйти" aria-label="Выйти" class="logout">↪</button></form></div></aside>{% endif %}
+<main class="{% if user.is_authenticated %}main{% else %}login-main{% endif %}"><div class="page">{% for message in messages %}<div class="notice" role="status">{{ message }}</div>{% endfor %}{% block content %}{% endblock %}</div></main></body></html>
